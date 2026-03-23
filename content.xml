@@ -1,0 +1,1008 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260323113229Q0H9OL</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260323113229NYKU1O</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Actividad2a_Villar_Herrera_JoseCarlos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Actividad Módulo 2.a</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>José Carlos Villar Herrera</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Actividad Módulo 2.a</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1774261943528</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mn31r1dm-9u6yvb35r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Título. Descripción de la SdA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Título. Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Título. Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn31r1dm-9u6yvb35r</odePageId>
+      <odeBlockId>block-mn310rww-6c22qp6wt</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn31r1dm-9u6yvb35r</odePageId>
+          <odeBlockId>block-mn310rww-6c22qp6wt</odeBlockId>
+          <odeIdeviceId>idevice-mn310rww-qh8hf3kgt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text">
+<ul>
+<li><span style="font-size: 12pt;"><strong>Etapa educativa y nivel:</strong></span>
+<ul style="list-style-type: square;">
+<li><span style="font-size: 12pt;">Ciclo Formativo de Grado Superior</span></li>
+<li><span style="font-size: 12pt;">Familia Profesional: Informática y Comunicaciones</span></li>
+<li><span style="font-size: 12pt;">Ciclo: Administración de Sistemas Informáticos en Red (ASIR)</span></li>
+<li><span style="font-size: 12pt;">Curso: 1º</span></li>
+</ul>
+</li>
+</ul>
+<ul style="list-style-type: square;">
+<li><span style="font-size: 12pt;"><strong>Módulos implicados:</strong> Sostenibilidad Aplicada al Sistema Productivo.</span></li>
+<li><span style="font-size: 12pt;"><strong>Agrupamientos y organización espacial:</strong> Al contar con una clase de 30 alumnos y alumnas, se organizarán en 5 equipos de 6 personas cada uno.</span><br /></li>
+<li><span style="font-size: 12pt;"><strong>Temporalización:</strong> La actividad se desarrollará a lo largo de 5 horas lectivas; dado que se dispone de una hora semanal, se extenderá durante un periodo de 5 semanas.</span></li>
+<li><span style="font-size: 12pt;"><strong>Tareas:</strong> Todos los grupos elaborarán una infografía y, posteriormente, cada uno elegirá entre realizar un vídeo, un pódcast o un breakout.<br /></span></li>
+<li><span style="font-size: 12pt;"><strong>Herramientas tecnológicas:</strong> Para la elaboración de la infografía se utilizarán herramientas como Canva y/o Genially, u otras similares. Para la creación del vídeo se proponen programas como OBS Studio u OpenShot. En el caso del pódcast, se recomiendan Audacity y GarageBand, mientras que para el breakout se sugieren herramientas como Prezi, Kahoot, Quizizz o Quizlet. No obstante, se permitirá el uso de cualquier otra herramienta que el alumnado desee emplear, aunque no figure en esta lista.</span></li>
+</ul>
+<p><br /></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn310rww-qh8hf3kgt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text\">\n<ul>\n<li><span style=\"font-size: 12pt;\"><strong>Etapa educativa y nivel:</strong></span>\n<ul style=\"list-style-type: square;\">\n<li><span style=\"font-size: 12pt;\">Ciclo Formativo de Grado Superior</span></li>\n<li><span style=\"font-size: 12pt;\">Familia Profesional: Informática y Comunicaciones</span></li>\n<li><span style=\"font-size: 12pt;\">Ciclo: Administración de Sistemas Informáticos en Red (ASIR)</span></li>\n<li><span style=\"font-size: 12pt;\">Curso: 1º</span></li>\n</ul>\n</li>\n</ul>\n<ul style=\"list-style-type: square;\">\n<li><span style=\"font-size: 12pt;\"><strong>Módulos implicados:</strong> Sostenibilidad Aplicada al Sistema Productivo.</span></li>\n<li><span style=\"font-size: 12pt;\"><strong>Agrupamientos y organización espacial:</strong> Al contar con una clase de 30 alumnos y alumnas, se organizarán en 5 equipos de 6 personas cada uno.</span><br /></li>\n<li><span style=\"font-size: 12pt;\"><strong>Temporalización:</strong> La actividad se desarrollará a lo largo de 5 horas lectivas; dado que se dispone de una hora semanal, se extenderá durante un periodo de 5 semanas.</span></li>\n<li><span style=\"font-size: 12pt;\"><strong>Tareas:</strong> Todos los grupos elaborarán una infografía y, posteriormente, cada uno elegirá entre realizar un vídeo, un pódcast o un breakout.<br /></span></li>\n<li><span style=\"font-size: 12pt;\"><strong>Herramientas tecnológicas:</strong> Para la elaboración de la infografía se utilizarán herramientas como Canva y/o Genially, u otras similares. Para la creación del vídeo se proponen programas como OBS Studio u OpenShot. En el caso del pódcast, se recomiendan Audacity y GarageBand, mientras que para el breakout se sugieren herramientas como Prezi, Kahoot, Quizizz o Quizlet. No obstante, se permitirá el uso de cualquier otra herramienta que el alumnado desee emplear, aunque no figure en esta lista.</span></li>\n</ul>\n<p><br /></p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn31r1dn-z7yknmb06</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn31r1dn-z7yknmb06</odePageId>
+      <odeBlockId>block-mn310rwx-7jvscngrc</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn31r1dn-z7yknmb06</odePageId>
+          <odeBlockId>block-mn310rwx-7jvscngrc</odeBlockId>
+          <odeIdeviceId>idevice-mn310rwx-6tu3a5mru</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text">
+<p><strong>Justificación de su desarrollo y el impacto esperado:</strong><br /></p>
+<p>El sector tecnológico, y en particular el ámbito de los sistemas informáticos, desempeña un papel fundamental en la transformación sostenible de los entornos productivos. Esta SdA permite al alumnado analizar cómo las empresas del sector TIC pueden implementar políticas sostenibles que reduzcan su impacto ambiental y, al mismo tiempo, generen valor social y económico.</p>
+<p>El desarrollo de esta SdA tiene como objetivos:</p>
+<ul>
+<li>Concienciar al alumnado sobre el impacto real del uso y la gestión de las infraestructuras tecnológicas.<br /></li>
+<li>Fomentar la capacidad de análisis, síntesis y elaboración de propuestas concretas orientadas a la mejora de la sostenibilidad.<br /></li>
+<li>Preparar al alumnado para integrar criterios ambientales, sociales y de gobernanza (ASG) en su futura práctica profesional.</li>
+</ul>
+<p><strong>Relación con los ODS y los retos del siglo XXI:</strong><br /></p>
+<p>Esta SdA se vincula con los 17 Objetivos de Desarrollo Sostenible (ODS), prestando especial atención a los siguientes:</p>
+<ul>
+<li>ODS 9: Industria, innovación e infraestructura.<br /></li>
+<li>ODS 12: Producción y consumo responsables.<br /></li>
+<li>ODS 13: Acción por el clima.</li>
+</ul>
+<p>Asimismo, responde a retos actuales de gran relevancia, tales como:</p>
+<ul>
+<li>La digitalización sostenible.<br /></li>
+<li>El uso responsable de los recursos.<br /></li>
+<li>La reducción de la huella ecológica asociada a la tecnología.</li>
+</ul>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn310rwx-6tu3a5mru","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text\">\n<p><strong>Justificación de su desarrollo y el impacto esperado:</strong><br /></p>\n<p>El sector tecnológico, y en particular el ámbito de los sistemas informáticos, desempeña un papel fundamental en la transformación sostenible de los entornos productivos. Esta SdA permite al alumnado analizar cómo las empresas del sector TIC pueden implementar políticas sostenibles que reduzcan su impacto ambiental y, al mismo tiempo, generen valor social y económico.</p>\n<p>El desarrollo de esta SdA tiene como objetivos:</p>\n<ul>\n<li>Concienciar al alumnado sobre el impacto real del uso y la gestión de las infraestructuras tecnológicas.<br /></li>\n<li>Fomentar la capacidad de análisis, síntesis y elaboración de propuestas concretas orientadas a la mejora de la sostenibilidad.<br /></li>\n<li>Preparar al alumnado para integrar criterios ambientales, sociales y de gobernanza (ASG) en su futura práctica profesional.</li>\n</ul>\n<p><strong>Relación con los ODS y los retos del siglo XXI:</strong><br /></p>\n<p>Esta SdA se vincula con los 17 Objetivos de Desarrollo Sostenible (ODS), prestando especial atención a los siguientes:</p>\n<ul>\n<li>ODS 9: Industria, innovación e infraestructura.<br /></li>\n<li>ODS 12: Producción y consumo responsables.<br /></li>\n<li>ODS 13: Acción por el clima.</li>\n</ul>\n<p>Asimismo, responde a retos actuales de gran relevancia, tales como:</p>\n<ul>\n<li>La digitalización sostenible.<br /></li>\n<li>El uso responsable de los recursos.<br /></li>\n<li>La reducción de la huella ecológica asociada a la tecnología.</li>\n</ul>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn31r1do-0tvsmbehh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn31r1do-0tvsmbehh</odePageId>
+      <odeBlockId>block-mn310rwx-b4md9bu98</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn31r1do-0tvsmbehh</odePageId>
+          <odeBlockId>block-mn310rwx-b4md9bu98</odeBlockId>
+          <odeIdeviceId>idevice-mn310rwx-dwk7c51bu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text">
+<p><strong>Competencias clave (perfil de salida y descriptores operativos):</strong></p>
+<ul>
+<li>Competencia en conciencia y expresiones culturales: mediante la creación de productos digitales creativos.<br /></li>
+<li>Competencia en sostenibilidad: análisis y propuesta de mejoras en sistemas productivos TIC.<br /></li>
+<li>Competencia digital: uso de herramientas tecnológicas de forma crítica y responsable.<br /></li>
+<li>Competencia personal, social y de aprender a aprender: gestión de equipos, tiempo y tareas.</li>
+</ul>
+<p><strong>Competencias específicas del módulo:</strong><br /></p>
+<ul>
+<li>CE1: Analizar planes de sostenibilidad de empresas del sector TIC identificando actores clave.<br /></li>
+<li>CE2: Identificar aspectos ASG relevantes y definir acciones sostenibles de mejora.<br /></li>
+<li>CE3: Diseñar indicadores y evaluar el desempeño de una empresa en términos de sostenibilidad.</li>
+</ul>
+<p><strong>Saberes básicos:</strong></p>
+<ul>
+<li>Introducción a la sostenibilidad y Agenda 2030.<br /></li>
+<li>Grupos de interés en la empresa.<br /></li>
+<li>Aspectos ASG: ambientales, sociales y de gobernanza.<br /></li>
+<li>Herramientas de evaluación y medición del desempeño sostenible.<br /></li>
+<li>Planes de sostenibilidad: diseño, estructura e impacto.</li>
+</ul>
+<p><strong>Criterios de evaluación:</strong></p>
+<ol style="list-style-type: lower-alpha;">
+<li>Identificación de grupos de interés.<br /></li>
+<li>Análisis de aspectos ASG y su relación con los objetivos empresariales.<br /></li>
+<li>Definición de acciones sostenibles.<br /></li>
+<li>Establecimiento de métricas e indicadores.<br /></li>
+<li>Elaboración de un informe de sostenibilidad</li>
+</ol>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn310rwx-dwk7c51bu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text\">\n<p><strong>Competencias clave (perfil de salida y descriptores operativos):</strong></p>\n<ul>\n<li>Competencia en conciencia y expresiones culturales: mediante la creación de productos digitales creativos.<br /></li>\n<li>Competencia en sostenibilidad: análisis y propuesta de mejoras en sistemas productivos TIC.<br /></li>\n<li>Competencia digital: uso de herramientas tecnológicas de forma crítica y responsable.<br /></li>\n<li>Competencia personal, social y de aprender a aprender: gestión de equipos, tiempo y tareas.</li>\n</ul>\n<p><strong>Competencias específicas del módulo:</strong><br /></p>\n<ul>\n<li>CE1: Analizar planes de sostenibilidad de empresas del sector TIC identificando actores clave.<br /></li>\n<li>CE2: Identificar aspectos ASG relevantes y definir acciones sostenibles de mejora.<br /></li>\n<li>CE3: Diseñar indicadores y evaluar el desempeño de una empresa en términos de sostenibilidad.</li>\n</ul>\n<p><strong>Saberes básicos:</strong></p>\n<ul>\n<li>Introducción a la sostenibilidad y Agenda 2030.<br /></li>\n<li>Grupos de interés en la empresa.<br /></li>\n<li>Aspectos ASG: ambientales, sociales y de gobernanza.<br /></li>\n<li>Herramientas de evaluación y medición del desempeño sostenible.<br /></li>\n<li>Planes de sostenibilidad: diseño, estructura e impacto.</li>\n</ul>\n<p><strong>Criterios de evaluación:</strong></p>\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Identificación de grupos de interés.<br /></li>\n<li>Análisis de aspectos ASG y su relación con los objetivos empresariales.<br /></li>\n<li>Definición de acciones sostenibles.<br /></li>\n<li>Establecimiento de métricas e indicadores.<br /></li>\n<li>Elaboración de un informe de sostenibilidad</li>\n</ol>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn31r1do-axi4jwk5x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn31r1do-axi4jwk5x</odePageId>
+      <odeBlockId>block-mn310rwx-hno3n9pmk</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn31r1do-axi4jwk5x</odePageId>
+          <odeBlockId>block-mn310rwx-hno3n9pmk</odeBlockId>
+          <odeIdeviceId>idevice-mn310rwx-3a0jpqzl0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se empleará la metodología de Aprendizaje Basado en Retos (ABR), a través de la cual el alumnado se enfrentará al desafío de “analizar y rediseñar el plan de sostenibilidad de una empresa del sector TIC”. Este enfoque sitúa al estudiante en el centro del proceso de aprendizaje, promoviendo una implicación activa y significativa en la construcción de su propio conocimiento.</p>
+<p>El trabajo se desarrollará en equipos colaborativos, favoreciendo la cooperación, la toma de decisiones conjunta y el desarrollo de habilidades sociales y comunicativas. A lo largo del proceso, el alumnado deberá investigar, analizar información relevante, identificar problemáticas reales y plantear soluciones viables e innovadoras.</p>
+<p>Como producto final, cada grupo elaborará una infografía y un recurso multimedia (vídeo, pódcast o breakout), mediante los cuales presentará sus propuestas de mejora en sostenibilidad. De este modo, no solo se trabajan los contenidos propios del módulo, sino también la competencia digital y la capacidad de comunicar ideas de forma clara y eficaz.</p>
+<p>Asimismo, esta metodología fomenta la autonomía, el pensamiento crítico y la capacidad de resolución de problemas reales, al tiempo que contribuye a desarrollar una visión más consciente y responsable sobre el impacto de la tecnología en el entorno.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn310rwx-3a0jpqzl0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se empleará la metodología de Aprendizaje Basado en Retos (ABR), a través de la cual el alumnado se enfrentará al desafío de “analizar y rediseñar el plan de sostenibilidad de una empresa del sector TIC”. Este enfoque sitúa al estudiante en el centro del proceso de aprendizaje, promoviendo una implicación activa y significativa en la construcción de su propio conocimiento.</p>\n<p>El trabajo se desarrollará en equipos colaborativos, favoreciendo la cooperación, la toma de decisiones conjunta y el desarrollo de habilidades sociales y comunicativas. A lo largo del proceso, el alumnado deberá investigar, analizar información relevante, identificar problemáticas reales y plantear soluciones viables e innovadoras.</p>\n<p>Como producto final, cada grupo elaborará una infografía y un recurso multimedia (vídeo, pódcast o breakout), mediante los cuales presentará sus propuestas de mejora en sostenibilidad. De este modo, no solo se trabajan los contenidos propios del módulo, sino también la competencia digital y la capacidad de comunicar ideas de forma clara y eficaz.</p>\n<p>Asimismo, esta metodología fomenta la autonomía, el pensamiento crítico y la capacidad de resolución de problemas reales, al tiempo que contribuye a desarrollar una visión más consciente y responsable sobre el impacto de la tecnología en el entorno.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn31r1dp-z4r7oqxsa</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn31r1dp-z4r7oqxsa</odePageId>
+      <odeBlockId>block-mn310rwx-bzspx9ufw</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn31r1dp-z4r7oqxsa</odePageId>
+          <odeBlockId>block-mn310rwx-bzspx9ufw</odeBlockId>
+          <odeIdeviceId>idevice-mn310rwx-90y1yu3gi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta SdA se alinea con los principales proyectos y programas del centro, contribuyendo de manera directa a su desarrollo e implementación:</p>
+<ul>
+<li>PLEI (Plan de Lectura, Escritura e Investigación): se fomenta la búsqueda, selección y análisis crítico de información procedente de distintas fuentes, así como la elaboración de contenidos propios (infografía y producto multimedia), promoviendo la competencia comunicativa y la alfabetización digital en el ámbito de la sostenibilidad.<br /></li>
+<li>PDC (Programa de Desarrollo de Competencias): se impulsa el desarrollo de competencias clave en contextos reales y significativos, especialmente la competencia digital, la competencia en comunicación lingüística, la competencia personal, social y de aprender a aprender, y la competencia emprendedora, a través del trabajo por retos.<br /></li>
+<li>PAD (Plan de Digitalización): se favorece la integración efectiva de herramientas digitales en el proceso de enseñanza-aprendizaje, mejorando tanto la competencia digital del alumnado como la del profesorado, y promoviendo un uso responsable, crítico y creativo de la tecnología.</li>
+</ul>
+<p>Asimismo, esta SdA contribuye a reforzar otras líneas estratégicas del centro, como la educación en valores, la sostenibilidad ambiental y el trabajo interdisciplinar, favoreciendo metodologías activas e inclusivas que atienden a la diversidad del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn310rwx-90y1yu3gi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta SdA se alinea con los principales proyectos y programas del centro, contribuyendo de manera directa a su desarrollo e implementación:</p>\n<ul>\n<li>PLEI (Plan de Lectura, Escritura e Investigación): se fomenta la búsqueda, selección y análisis crítico de información procedente de distintas fuentes, así como la elaboración de contenidos propios (infografía y producto multimedia), promoviendo la competencia comunicativa y la alfabetización digital en el ámbito de la sostenibilidad.<br /></li>\n<li>PDC (Programa de Desarrollo de Competencias): se impulsa el desarrollo de competencias clave en contextos reales y significativos, especialmente la competencia digital, la competencia en comunicación lingüística, la competencia personal, social y de aprender a aprender, y la competencia emprendedora, a través del trabajo por retos.<br /></li>\n<li>PAD (Plan de Digitalización): se favorece la integración efectiva de herramientas digitales en el proceso de enseñanza-aprendizaje, mejorando tanto la competencia digital del alumnado como la del profesorado, y promoviendo un uso responsable, crítico y creativo de la tecnología.</li>\n</ul>\n<p>Asimismo, esta SdA contribuye a reforzar otras líneas estratégicas del centro, como la educación en valores, la sostenibilidad ambiental y el trabajo interdisciplinar, favoreciendo metodologías activas e inclusivas que atienden a la diversidad del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn31r1dp-74mkes4ht</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn31r1dp-74mkes4ht</odePageId>
+      <odeBlockId>block-mn310rwx-4qqmm93fn</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn31r1dp-74mkes4ht</odePageId>
+          <odeBlockId>block-mn310rwx-4qqmm93fn</odeBlockId>
+          <odeIdeviceId>idevice-mn310rwx-qqhenw5ba</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Visita (virtual o presencial) a una empresa tecnológica que aplique políticas ASG:<br />Se organizará una visita a una empresa del sector TIC comprometida con criterios ambientales, sociales y de gobernanza (ASG). En caso de no ser posible de forma presencial, se realizará una visita virtual mediante vídeos, recorridos interactivos o encuentros online con personal de la empresa. Esta actividad permitirá al alumnado conocer de primera mano cómo se implementan medidas sostenibles en un entorno real, analizar buenas prácticas y relacionar los contenidos trabajados en el aula con situaciones profesionales concretas.<br /></li>
+<li>Charla con una persona experta en sostenibilidad del sector TIC:<br />Se contará con la participación de un/a profesional especializado/a en sostenibilidad dentro del ámbito tecnológico, que compartirá su experiencia, explicará los principales retos del sector y presentará casos reales. Esta intervención facilitará al alumnado una visión actualizada del mercado laboral, fomentará el interés por perfiles profesionales emergentes y permitirá plantear dudas y reflexiones en un contexto cercano y aplicado.<br /></li>
+<li>Participación opcional en una jornada de emprendimiento verde organizada por el centro o institución local:<br />Se ofrecerá al alumnado la posibilidad de participar en una jornada centrada en el emprendimiento sostenible, donde podrán conocer iniciativas innovadoras, proyectos reales y experiencias de personas emprendedoras. Esta actividad contribuirá a desarrollar la iniciativa personal, la creatividad y la conciencia ambiental, además de favorecer el contacto con el entorno socioeconómico y el tejido empresarial local.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn310rwx-qqhenw5ba","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Visita (virtual o presencial) a una empresa tecnológica que aplique políticas ASG:<br />Se organizará una visita a una empresa del sector TIC comprometida con criterios ambientales, sociales y de gobernanza (ASG). En caso de no ser posible de forma presencial, se realizará una visita virtual mediante vídeos, recorridos interactivos o encuentros online con personal de la empresa. Esta actividad permitirá al alumnado conocer de primera mano cómo se implementan medidas sostenibles en un entorno real, analizar buenas prácticas y relacionar los contenidos trabajados en el aula con situaciones profesionales concretas.<br /></li>\n<li>Charla con una persona experta en sostenibilidad del sector TIC:<br />Se contará con la participación de un/a profesional especializado/a en sostenibilidad dentro del ámbito tecnológico, que compartirá su experiencia, explicará los principales retos del sector y presentará casos reales. Esta intervención facilitará al alumnado una visión actualizada del mercado laboral, fomentará el interés por perfiles profesionales emergentes y permitirá plantear dudas y reflexiones en un contexto cercano y aplicado.<br /></li>\n<li>Participación opcional en una jornada de emprendimiento verde organizada por el centro o institución local:<br />Se ofrecerá al alumnado la posibilidad de participar en una jornada centrada en el emprendimiento sostenible, donde podrán conocer iniciativas innovadoras, proyectos reales y experiencias de personas emprendedoras. Esta actividad contribuirá a desarrollar la iniciativa personal, la creatividad y la conciencia ambiental, además de favorecer el contacto con el entorno socioeconómico y el tejido empresarial local.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn31r1dp-9b6kbtcj0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Atribución y descarga</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn31r1dp-9b6kbtcj0</odePageId>
+      <odeBlockId>block-mn310rwx-1wr0lnwgb</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn31r1dp-9b6kbtcj0</odePageId>
+          <odeBlockId>block-mn310rwx-1wr0lnwgb</odeBlockId>
+          <odeIdeviceId>idevice-mn310rwx-zfzb9z3ft</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text">
+<p>Licencia de uso:<br />Este recurso se ofrece bajo la licencia Creative Commons Reconocimiento - Compartir igual 4.0 Internacional (CC BY-SA 4.0).</p>
+<p><img src="{{context_path}}/content/resources/CC-BY-NC-SA-4.0.jpg" alt="" width="454" height="194" /></p>
+<p>Adaptado para eXeLearning por el profesor del módulo "Sostenibilidad Aplicada al Sistema Productivo", José Carlos Villar Herrera.</p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn310rwx-zfzb9z3ft","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text\">\n<p>Licencia de uso:<br />Este recurso se ofrece bajo la licencia Creative Commons Reconocimiento - Compartir igual 4.0 Internacional (CC BY-SA 4.0).</p>\n<p><img src=\"{{context_path}}/content/resources/CC-BY-NC-SA-4.0.jpg\" alt=\"\" width=\"454\" height=\"194\" /></p>\n<p>Adaptado para eXeLearning por el profesor del módulo \"Sostenibilidad Aplicada al Sistema Productivo\", José Carlos Villar Herrera.</p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn31r1dr-0su1qo2cg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descarga eXe</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descarga eXe</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descarga eXe</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn31r1dr-0su1qo2cg</odePageId>
+      <odeBlockId>block-mn310rwy-nldrmkcqh</odeBlockId>
+      <blockName>Descargar archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn31r1dr-0su1qo2cg</odePageId>
+          <odeBlockId>block-mn310rwy-nldrmkcqh</odeBlockId>
+          <odeIdeviceId>idevice-mn310rwy-zg2skdcqa</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p class="exe-block-warning">Antes de añadir un enlace de descarga a su página vaya a la pestaña de Propiedades y compruebe que la información es correcta.</p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mn31r1dr-0su1qo2cg</odePageId>
+      <odeBlockId>block-mn310rwy-pbtod4dnb</odeBlockId>
+      <blockName>Descargar archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn31r1dr-0su1qo2cg</odePageId>
+          <odeBlockId>block-mn310rwy-pbtod4dnb</odeBlockId>
+          <odeIdeviceId>idevice-mn310rwy-y28a923g8</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td>Actividad2a_Villar_Herrera_JoseCarlos</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>Actividad 2a</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td>José Carlos Villar Herrera</td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" class="cc cc-by-sa"><span></span>Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el fichero .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
